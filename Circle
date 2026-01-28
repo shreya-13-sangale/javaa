@@ -1,0 +1,27 @@
+import java.util.Scanner;
+public class Circle {
+
+	public static void main(String[] args) {
+	double circumference;
+	double area;
+	double radius;
+	double volume;
+	
+	Scanner sc=new Scanner(System.in);
+
+	System.out.print("Enter the radius:");
+	radius=sc.nextDouble();
+	
+	circumference=2*(Math.PI)*(radius);  
+	area=Math.PI*Math.pow(radius, 2);
+	volume=(4.0/3.0)*Math.PI*Math.pow(radius, 3);
+	
+	System.out.printf("the circumference is:%.1fcm\n", +circumference );
+	System.out.printf("the area is:%.3fcm^2\n", +area );
+	System.out.printf("the volume is: %.3fcm^3\n", +volume);
+
+	
+	sc.close();
+	}
+
+}
